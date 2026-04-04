@@ -76,12 +76,12 @@ telnet [dirección IP]
 
 ## Verificación de Servicios
 
-* **DHCP**
+### DHCP
 * Los dispositivos obtuvieron direcciones IP automáticamente.
 * Se confirmó el correcto funcionamiento del DHCP Relay.
-* **DNS**
+### DNS
 * Se resolvió correctamente el dominio configurado.
-* **HTTP**
+### HTTP
 * Se accedió correctamente al servidor web mediante el dominio:
 des.net
 
