@@ -13,3 +13,7 @@ Para verificar que los dispositivos recibieran correctamente su dirección IP, s
 ```bash
 ipconfig
 ```
+### Resultado
+* Los dispositivos obtuvieron direcciones IP válidas.
+* Se asignaron correctamente la puerta de enlace y el servidor DNS.
+* Se confirmó el funcionamiento del servicio DHCP.
