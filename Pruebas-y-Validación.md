@@ -17,3 +17,16 @@ ipconfig
 * Los dispositivos obtuvieron direcciones IP válidas.
 * Se asignaron correctamente la puerta de enlace y el servidor DNS.
 * Se confirmó el funcionamiento del servicio DHCP.
+
+---
+
+## Verificación de VLANs
+
+Para comprobar la correcta creación y asignación de VLANs en los switches, se utilizó:
+
+```bash
+show vlan brief
+```
+### Resultado
+* Las VLANs fueron creadas correctamente.
+* Los puertos se encontraban asignados a las VLANs correspondientes.
