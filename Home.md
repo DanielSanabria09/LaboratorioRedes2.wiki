@@ -30,7 +30,8 @@ Diseñar, implementar y validar una red SOHO funcional que integre servicios IPv
 
 A continuación se presenta la topología general implementada en Cisco Packet Tracer:
 
-"C:\Users\Daniel Sanabria\Downloads\Topologia General.png"
+<img width="1919" height="1010" alt="Topologia General" src="https://github.com/user-attachments/assets/f2c36e3d-d9aa-4165-b625-2d6bc900d560" />
+
 
 ---
 
