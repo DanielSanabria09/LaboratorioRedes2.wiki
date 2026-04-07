@@ -36,6 +36,18 @@ Se diseñó un esquema de direccionamiento IPv4 utilizando VLSM, de acuerdo con 
 | 65   | 172.19.8.0    | 255.255.255.0  | 172.19.8.1 – 172.19.8.254       | 172.19.8.255     |
 | 99   | 172.19.9.0    | 255.255.255.0  | 172.19.9.1 – 172.19.9.254       | 172.19.9.255     |
 
+## Proceso de Subneteo (Diseño Manual)
+
+El diseño del esquema de direccionamiento IPv4 se realizó aplicando la técnica de VLSM (Variable Length Subnet Mask), teniendo en cuenta los requerimientos de cada VLAN y de las redes WAN.
+
+A continuación, se presenta el proceso manual realizado para el cálculo de subredes, máscaras, rangos de hosts y direcciones de broadcast:
+
+### Subneteo Red Interna (SOHO)
+![WhatsApp Image 2026-04-07 at 17 03 43](https://github.com/user-attachments/assets/456ffc80-d791-4a9d-b055-9d311ccf4f8a)
+
+### Subneteo Redes WAN e ISP
+![WhatsApp Image 2026-04-07 at 17 03 44](https://github.com/user-attachments/assets/17010a07-5b72-4a73-a6ab-abb1392b318b)
+
 ---
 
 ## Tabla de Direccionamiento
