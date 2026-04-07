@@ -57,6 +57,23 @@ Esto permitió una distribución eficiente de direcciones IP y un mejor aprovech
 
 Se implementó el protocolo EIGRP para el intercambio de rutas entre redes.
 
+## Justificación del uso de EIGRP frente a OSPF
+
+Se evaluaron los protocolos de enrutamiento EIGRP y OSPF para la implementación de la red.
+
+Se seleccionó EIGRP debido a las siguientes razones:
+
+- Presenta una convergencia más rápida en comparación con OSPF.
+- Tiene una configuración más sencilla.
+- Es más adecuado para redes de tamaño pequeño a mediano como la implementada.
+- Utiliza menos recursos en comparación con OSPF.
+
+Por otro lado, OSPF es más robusto y escalable, pero está diseñado principalmente para redes de gran tamaño donde se requiere una administración más compleja del enrutamiento.
+
+Por estas razones, EIGRP resultó ser la mejor opción para este escenario.
+
+---
+
 ### Análisis
 
 - Se evidenció una rápida convergencia.
