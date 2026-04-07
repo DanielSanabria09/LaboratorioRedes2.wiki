@@ -48,6 +48,9 @@ A continuación, se presenta el proceso manual realizado para el cálculo de sub
 ### Subneteo Redes WAN e ISP
 ![WhatsApp Image 2026-04-07 at 17 03 44](https://github.com/user-attachments/assets/17010a07-5b72-4a73-a6ab-abb1392b318b)
 
+Estas evidencias muestran el procedimiento matemático utilizado para garantizar una asignación eficiente de direcciones IP en toda la topología.
+
+
 ---
 
 ## Tabla de Direccionamiento
