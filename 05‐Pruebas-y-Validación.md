@@ -85,6 +85,9 @@ telnet [dirección IP]
 * La autenticación se realizó mediante contraseña configurada.
 * Se confirmó la correcta configuración de las líneas VTY.
 
+![WhatsApp Image 2026-04-03 at 18 17 57](https://github.com/user-attachments/assets/c05a8d91-393a-4083-a3f5-e8fda222713b)
+
+
 ---
 
 ## Verificación de Servicios
