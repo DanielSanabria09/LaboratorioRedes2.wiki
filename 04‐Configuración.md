@@ -112,6 +112,9 @@ network 172.19.0.0
 no auto-summary
 ```
 
+![WhatsApp Image 2026-04-07 at 19 56 51](https://github.com/user-attachments/assets/ffbc5e45-8a4e-4d7b-98f5-aa2747422001)
+
+
 ### Configuración de WLC
 Se configuró el controlador inalámbrico con:
 
