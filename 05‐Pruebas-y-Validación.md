@@ -27,7 +27,8 @@ Para comprobar la correcta creación y asignación de VLANs en los switches, se 
 ```bash
 show vlan brief
 ```
-![WhatsApp Image 2026-04-07 at 19 56 51](https://github.com/user-attachments/assets/0980277b-172d-4126-914d-7046afa3d5ea)
+
+![WhatsApp Image 2026-04-07 at 20 00 54 (1)](https://github.com/user-attachments/assets/874ba541-af62-47b1-a462-ebbf15eb8c05)
 
 
 
@@ -43,7 +44,8 @@ Se realizaron pruebas de conectividad utilizando:
 ```bash
 ping [dirección IP]
 ```
-![WhatsApp Image 2026-04-07 at 19 56 51](https://github.com/user-attachments/assets/ca43ca46-6907-4ead-a569-cb68cabdf782)
+
+![WhatsApp Image 2026-04-07 at 19 54 07](https://github.com/user-attachments/assets/6677eb79-2d5a-444c-8bdd-79f309bb00e1)
 
 
 ### Resultados
@@ -61,7 +63,8 @@ Para verificar el funcionamiento del protocolo Spanning Tree Protocol (STP), se 
 ```bash
 show spanning-tree
 ```
-![WhatsApp Image 2026-04-07 at 19 56 51](https://github.com/user-attachments/assets/e821f3ba-db46-40e7-8dd1-724bcc910018)
+
+![WhatsApp Image 2026-04-07 at 20 08 36](https://github.com/user-attachments/assets/75b3f39c-2944-4a78-8fd6-59c84255c3b2)
 
 
 ### Resultados
